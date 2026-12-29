@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JBBM Infra Services | Integrated Facility Management &amp; Infrastructure Solutions</title>
+  <meta
+    name="description"
+    content="JBBM Infra Services is a professional facility management services provider in India offering housekeeping services, security services, manpower supply, technical maintenance, and integrated facility management."
+  />
+  <meta
+    name="keywords"
+    content="Facility Management Services, Housekeeping Services, Security Services, Manpower Supply Services, Technical Maintenance Services, Integrated Facility Management, Facility Service Provider in India, JBBM Infra Services"
+  />
+  <meta name="author" content="JBBM Infra Services" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jbbm.co.in/" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JBBM Infra Services" />
+  <meta property="og:title" content="JBBM Infra Services | Complete Facility Management Solutions" />
+  <meta
+    property="og:description"
+    content="Reliable, professional, and integrated facility services including housekeeping, security, manpower, and technical maintenance across India."
+  />
+  <meta property="og:url" content="https://jbbm.co.in/" />
+  <meta property="og:image" content="https://jbbm.co.in/images/slider1.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Structured Data (Verified Information Only) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "JBBM Infra Services",
+      "url": "https://jbbm.co.in",
+      "logo": "https://jbbm.co.in/images/logo.png",
+      "description": "Professional facility management and infrastructure services company delivering housekeeping, security, manpower supply, technical maintenance, and integrated facility management solutions."
+    }
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Utility Top Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <a href="pages/contact.html" class="topbar__item">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <span>[Add Company Phone Number]</span>
+        </a>
+        <a href="pages/contact.html" class="topbar__item">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <span>[Add Official Email Address]</span>
+        </a>
+        <span class="topbar__item">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          <span>www.jbbm.co.in</span>
+        </span>
+      </div>
+      <div class="topbar__social" aria-label="Social Media Links">
+        <a href="#" aria-label="Facebook (Placeholder)" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" aria-label="LinkedIn (Placeholder)" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Instagram (Placeholder)" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" aria-label="X / Twitter (Placeholder)" title="Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="JBBM Infra Services Home">
+        <img src="images/logo.png" alt="JBBM Infra Services Logo" class="brand__logo" width="46" height="46" />
+        <span class="brand__text">
+          <span class="brand__name">JBBM Infra Services</span>
+          <span class="brand__tagline">Facility &amp; Infrastructure Solutions</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active" data-page="home" aria-current="page">Home</a>
+        <a href="pages/about.html" class="nav-link" data-page="about">About Us</a>
+
+        <div class="nav-item--dropdown">
+          <a href="pages/services.html" class="nav-link" data-page="services" data-dropdown-toggle aria-haspopup="true">
+            Services <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i>
+          </a>
+          <div class="dropdown-menu" role="menu">
+            <a href="pages/services.html#housekeeping" class="dropdown-link" role="menuitem">
+              <i class="fa-solid fa-broom" aria-hidden="true"></i>
+              <span>Housekeeping Services</span>
+            </a>
+            <a href="pages/services.html#security" class="dropdown-link" role="menuitem">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <span>Security Services</span>
+            </a>
+            <a href="pages/services.html#manpower" class="dropdown-link" role="menuitem">
+              <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
+              <span>Manpower Services</span>
+            </a>
+            <a href="pages/services.html#technical" class="dropdown-link" role="menuitem">
+              <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+              <span>Technical Services</span>
+            </a>
+            <a href="pages/services.html#facility-management" class="dropdown-link" role="menuitem">
+              <i class="fa-solid fa-building-shield" aria-hidden="true"></i>
+              <span>Integrated Facility Management</span>
+            </a>
+            <a href="pages/services.html#support" class="dropdown-link" role="menuitem">
+              <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+              <span>Office &amp; Support Services</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="pages/gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+        <a href="pages/contact.html" class="nav-link" data-page="contact">Contact Us</a>
+        <a href="pages/contact.html#quote-form" class="btn btn--primary btn--sm nav-cta">
+          Get a Quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. Hero Image Slider -->
+    <section class="hero-slider" id="heroSlider" aria-roledescription="carousel" aria-label="Featured Services Highlights">
+      <div class="hero-slides">
+        <!-- Slide 1 -->
+        <article class="hero-slide is-active" aria-hidden="false">
+          <img
+            src="images/slider1.jpg"
+            alt="Modern corporate office lobby maintained under integrated facility management"
+            class="hero-slide__img"
+          />
+          <div class="hero-slide__overlay" aria-hidden="true"></div>
+          <div class="container hero-slide__content">
+            <div class="hero-copy">
+              <span class="hero-badge">
+                <i class="fa-solid fa-building" aria-hidden="true"></i> Integrated Facility Management
+              </span>
+              <h1 class="hero-title">Complete Facility Management Solutions</h1>
+              <p class="hero-desc">
+                Reliable, Professional &amp; Integrated Facility Services for Every Business.
+              </p>
+              <div class="hero-actions">
+                <a href="pages/services.html" class="btn btn--accent btn--lg">
+                  Explore Our Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="pages/contact.html" class="btn btn--outline-light btn--lg">
+                  Contact Us
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="hero-slide" aria-hidden="true">
+          <img
+            src="images/slider2.jpg"
+            alt="Smartly uniformed corporate security personnel at an office access desk"
+            class="hero-slide__img"
+          />
+          <div class="hero-slide__overlay" aria-hidden="true"></div>
+          <div class="container hero-slide__content">
+            <div class="hero-copy">
+              <span class="hero-badge">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Manpower &amp; Security
+              </span>
+              <h2 class="hero-title">Your Trusted Partner in Manpower &amp; Security</h2>
+              <p class="hero-desc">
+                Providing Skilled Workforce and Professional Security Solutions.
+              </p>
+              <div class="hero-actions">
+                <a href="pages/services.html#security" class="btn btn--accent btn--lg">
+                  Explore Our Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="pages/contact.html" class="btn btn--outline-light btn--lg">
+                  Contact Us
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="hero-slide" aria-hidden="true">
+          <img
+            src="images/slider3.jpg"
+            alt="Trained technical maintenance engineer inspecting commercial HVAC and electrical systems"
+            class="hero-slide__img"
+          />
+          <div class="hero-slide__overlay" aria-hidden="true"></div>
+          <div class="container hero-slide__content">
+            <div class="hero-copy">
+              <span class="hero-badge">
+                <i class="fa-solid fa-gears" aria-hidden="true"></i> Technical &amp; Housekeeping
+              </span>
+              <h2 class="hero-title">Excellence in Every Service</h2>
+              <p class="hero-desc">
+                Delivering Quality Housekeeping, Technical and Infrastructure Support.
+              </p>
+              <div class="hero-actions">
+                <a href="pages/services.html#technical" class="btn btn--accent btn--lg">
+                  Explore Our Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="pages/contact.html" class="btn btn--outline-light btn--lg">
+                  Contact Us
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Slider Controls -->
+      <button type="button" class="slider-arrow slider-arrow--prev" aria-label="Previous slide">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="slider-arrow slider-arrow--next" aria-label="Next slide">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+
+      <!-- Dot Indicators -->
+      <div class="slider-dots" role="tablist" aria-label="Choose slide">
+        <button type="button" class="slider-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+        <button type="button" class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+        <button type="button" class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Corporate Assurance Strip -->
+    <div class="trust-strip">
+      <div class="container trust-strip__grid">
+        <div class="trust-item">
+          <div class="trust-item__icon"><i class="fa-solid fa-user-check" aria-hidden="true"></i></div>
+          <div>
+            <div class="trust-item__title">Trained Workforce</div>
+            <div class="trust-item__sub">Verified &amp; supervised personnel</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i></div>
+          <div>
+            <div class="trust-item__title">Quality Standards</div>
+            <div class="trust-item__sub">Structured SOPs &amp; checklists</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon"><i class="fa-solid fa-sliders" aria-hidden="true"></i></div>
+          <div>
+            <div class="trust-item__title">Tailored Operations</div>
+            <div class="trust-item__sub">Custom plans per facility</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+          <div>
+            <div class="trust-item__title">Dependable Support</div>
+            <div class="trust-item__sub">Responsive client coordination</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- B. Welcome / Introduction Section -->
+    <section class="section">
+      <div class="container split-grid">
+        <div class="split-media reveal reveal--left">
+          <div class="media-bg-shape" aria-hidden="true"></div>
+          <div class="media-frame">
+            <img
+              src="images/welcome.jpg"
+              alt="Facility management supervisor inspecting workspace quality standards with staff"
+              loading="lazy"
+            />
+          </div>
+          <div class="media-accent-card">
+            <div class="media-accent-card__icon">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="media-accent-card__title">Operational Excellence</div>
+              <div class="media-accent-card__text">Safe, clean &amp; productive spaces</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-content reveal reveal--right">
+          <span class="eyebrow">Who We Are</span>
+          <h2>Welcome to JBBM Infra Services</h2>
+          <p>
+            JBBM Infra Services is a professional facility management and infrastructure support provider
+            delivering integrated, dependable solutions to commercial establishments, corporate offices,
+            residential complexes, industrial facilities, and institutions.
+          </p>
+          <p>
+            By combining trained manpower, disciplined supervision, and structured service processes,
+            we help organizations maintain spotless, secure, and smoothly running premises — allowing
+            teams to stay focused on their core operations.
+          </p>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Professional workforce</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Quality service delivery</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Reliable operations</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Customer satisfaction</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Customized facility management solutions</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Transparent supervision &amp; reporting</li>
+          </ul>
+
+          <div class="inline-actions">
+            <a href="pages/about.html" class="btn btn--primary">
+              Learn More About Us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="pages/contact.html#quote-form" class="btn btn--outline">
+              Request a Proposal
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Our Core Services -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">What We Offer</span>
+          <h2 class="section-title">Our Core Services</h2>
+          <p class="section-subtitle">
+            Comprehensive soft services, security operations, manpower supply, and technical maintenance
+            under one coordinated corporate umbrella.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Housekeeping Services -->
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__media">
+              <img
+                src="images/service-housekeeping.jpg"
+                alt="Spotless reflective marble lobby maintained to corporate housekeeping standards"
+                loading="lazy"
+              />
+              <div class="service-card__icon" aria-hidden="true"><i class="fa-solid fa-broom"></i></div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Housekeeping Services</h3>
+              <ul class="service-card__list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Office housekeeping</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Commercial cleaning</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Deep cleaning</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Washroom maintenance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Floor and carpet cleaning</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Pantry and office assistance</li>
+              </ul>
+              <a href="pages/services.html#housekeeping" class="service-card__link">
+                Explore Service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Security Services -->
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__media">
+              <img
+                src="images/service-security.jpg"
+                alt="Alert uniformed security guard managing corporate building access"
+                loading="lazy"
+              />
+              <div class="service-card__icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Security Services</h3>
+              <ul class="service-card__list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Security guards</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Corporate security</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Residential security</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Industrial security</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Access control</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Visitor management</li>
+              </ul>
+              <a href="pages/services.html#security" class="service-card__link">
+                Explore Service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Manpower Services -->
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-card__media">
+              <img
+                src="images/service-manpower.jpg"
+                alt="Trained team of corporate facility supervisors and skilled manpower staff"
+                loading="lazy"
+              />
+              <div class="service-card__icon" aria-hidden="true"><i class="fa-solid fa-users-gear"></i></div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Manpower Services</h3>
+              <ul class="service-card__list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Skilled manpower</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Semi-skilled manpower</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Unskilled manpower</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Office support staff</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Facility supervisors</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Administrative manpower</li>
+              </ul>
+              <a href="pages/services.html#manpower" class="service-card__link">
+                Explore Service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Technical Services -->
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__media">
+              <img
+                src="images/service-technical.jpg"
+                alt="Technicians performing electrical and preventive maintenance inspection"
+                loading="lazy"
+              />
+              <div class="service-card__icon" aria-hidden="true"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Technical Services</h3>
+              <ul class="service-card__list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Electrical maintenance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Plumbing services</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> HVAC and AC maintenance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Civil maintenance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Equipment maintenance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Preventive maintenance</li>
+              </ul>
+              <a href="pages/services.html#technical" class="service-card__link">
+                Explore Service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Facility Management -->
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__media">
+              <img
+                src="images/service-facility.jpg"
+                alt="Spotless modern corporate atrium under integrated facility management"
+                loading="lazy"
+              />
+              <div class="service-card__icon" aria-hidden="true"><i class="fa-solid fa-building-shield"></i></div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Facility Management</h3>
+              <ul class="service-card__list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Integrated facility management</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Building maintenance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Daily facility operations</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Workplace management</li>
+              </ul>
+              <a href="pages/services.html#facility-management" class="service-card__link">
+                Explore Service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Support Services -->
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-card__media">
+              <img
+                src="images/service-support.jpg"
+                alt="Corporate pantry attendant and front desk support hospitality service"
+                loading="lazy"
+              />
+              <div class="service-card__icon" aria-hidden="true"><i class="fa-solid fa-mug-hot"></i></div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Support Services</h3>
+              <ul class="service-card__list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Pantry services</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Office boys</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Front desk assistance</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Office support services</li>
+              </ul>
+              <a href="pages/services.html#support" class="service-card__link">
+                Explore Service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a href="pages/services.html" class="btn btn--navy btn--lg">
+            View All Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Why Choose JBBM Infra Services? -->
+    <section class="section section--navy">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow--light">Our Advantage</span>
+          <h2 class="section-title">Why Choose JBBM Infra Services?</h2>
+          <p class="section-subtitle">
+            Structured execution, accountable teams, and consistent quality benchmarks tailored to modern
+            corporate, industrial, and institutional expectations.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></div>
+            <h3>Experienced &amp; Trained Workforce</h3>
+            <p>
+              Skilled, background-checked, and uniformed personnel trained in workplace etiquette, safety
+              procedures, and modern operational tools.
+            </p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></div>
+            <h3>Professional Service Standards</h3>
+            <p>
+              Documented operating procedures, shift checklists, and disciplined site supervision keep
+              service quality consistent across every floor and facility.
+            </p>
+          </div>
+          <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-card__icon"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i></div>
+            <h3>Customized Solutions</h3>
+            <p>
+              Every site has distinct needs. We design flexible manpower and maintenance plans aligned
+              to your facility layout, footfall, and budget.
+            </p>
+          </div>
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+            <h3>Reliable &amp; Timely Support</h3>
+            <p>
+              Prompt coordination, proactive escalation handling, and punctual shift deployment ensure
+              uninterrupted daily operations.
+            </p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div>
+            <h3>Quality Assurance</h3>
+            <p>
+              Regular site inspections, supervisor audits, and client feedback reviews help us uphold
+              hygiene, safety, and technical uptime benchmarks.
+            </p>
+          </div>
+          <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-card__icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+            <h3>Customer-Focused Approach</h3>
+            <p>
+              Transparent communication and dedicated relationship focus allow us to build dependable,
+              long-term partnerships with every client.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Our Work Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow--accent">How We Work</span>
+          <h2 class="section-title">Our Work Process</h2>
+          <p class="section-subtitle">
+            A clear four-step onboarding and delivery framework built for smooth transitions and
+            dependable ongoing facility performance.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal reveal-delay-1">
+            <div class="process-step__num">01</div>
+            <h3>Understand Requirements</h3>
+            <p>
+              We assess your premises, operational schedules, safety guidelines, and specific service
+              expectations in detail.
+            </p>
+          </div>
+          <div class="process-step reveal reveal-delay-2">
+            <div class="process-step__num">02</div>
+            <h3>Plan &amp; Customize Solutions</h3>
+            <p>
+              Our team drafts a tailored service blueprint covering staffing mix, shift rosters, SOPs,
+              and quality checklists.
+            </p>
+          </div>
+          <div class="process-step reveal reveal-delay-3">
+            <div class="process-step__num">03</div>
+            <h3>Deploy Professional Workforce</h3>
+            <p>
+              Briefed, uniformed, and site-ready personnel are onboarded smoothly with active
+              supervisory oversight from day one.
+            </p>
+          </div>
+          <div class="process-step reveal reveal-delay-4">
+            <div class="process-step__num">04</div>
+            <h3>Monitor &amp; Deliver Quality</h3>
+            <p>
+              Ongoing audits, performance tracking, and responsive client reviews keep service delivery
+              consistent and continually improving.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Industries We Serve -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Sectors Covered</span>
+          <h2 class="section-title">Industries We Serve</h2>
+          <p class="section-subtitle">
+            Adaptable facility management, security, and technical maintenance solutions built for
+            diverse environments across India.
+          </p>
+        </div>
+
+        <div class="industries-grid">
+          <div class="industry-card reveal reveal-delay-1">
+            <div class="industry-card__icon"><i class="fa-solid fa-city" aria-hidden="true"></i></div>
+            <h3>Corporate Offices</h3>
+            <p>Clean, welcoming, and professionally managed workspaces for modern enterprises.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-2">
+            <div class="industry-card__icon"><i class="fa-solid fa-building" aria-hidden="true"></i></div>
+            <h3>Commercial Buildings</h3>
+            <p>End-to-end lobby, common area, security, and utility operations management.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-3">
+            <div class="industry-card__icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></div>
+            <h3>Residential Societies</h3>
+            <p>Safe, hygienic, and well-maintained gated communities and apartment complexes.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-4">
+            <div class="industry-card__icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></div>
+            <h3>Hospitals &amp; Healthcare</h3>
+            <p>Strict hygiene discipline, trained support staff, and reliable facility upkeep.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-1">
+            <div class="industry-card__icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+            <h3>Educational Institutions</h3>
+            <p>Secure campuses, clean classrooms, and dependable maintenance across academic blocks.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-2">
+            <div class="industry-card__icon"><i class="fa-solid fa-industry" aria-hidden="true"></i></div>
+            <h3>Industrial Facilities</h3>
+            <p>Plant housekeeping, technical maintenance, and disciplined perimeter security.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-3">
+            <div class="industry-card__icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></div>
+            <h3>Shopping Complexes</h3>
+            <p>High-footfall cleaning standards, visitor safety, and uninterrupted utility uptime.</p>
+          </div>
+          <div class="industry-card reveal reveal-delay-4">
+            <div class="industry-card__icon"><i class="fa-solid fa-hotel" aria-hidden="true"></i></div>
+            <h3>Hotels &amp; Hospitality</h3>
+            <p>Courteous support personnel and immaculate presentation for guest satisfaction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Call to Action Section -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner__content">
+            <h2>Looking for Reliable Facility Management Services?</h2>
+            <p>
+              Let JBBM Infra Services take care of your facility requirements while you focus on your
+              core business.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="pages/contact.html#quote-form" class="btn btn--accent btn--lg">
+              Get a Free Quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="pages/contact.html" class="btn btn--outline-light btn--lg">
+              Contact Our Team
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Homepage Gallery Preview -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Service Showcase</span>
+          <h2 class="section-title">Inside Our Service Capabilities</h2>
+          <p class="section-subtitle">
+            Representative visuals illustrating our housekeeping, security, manpower, and technical
+            maintenance standards.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure
+            class="gallery-item reveal reveal-delay-1"
+            tabindex="0"
+            data-category="housekeeping"
+            data-label="Housekeeping"
+            data-title="Mechanized Corporate Floor Care"
+          >
+            <img src="images/service-housekeeping.jpg" alt="Representative image of spotless reflective marble lobby floor care" loading="lazy" />
+            <div class="gallery-item__zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></div>
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__tag">Housekeeping</span>
+              <span class="gallery-item__title">Mechanized Corporate Floor Care</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-item reveal reveal-delay-2"
+            tabindex="0"
+            data-category="security"
+            data-label="Security"
+            data-title="Corporate Lobby Access Control"
+          >
+            <img src="images/service-security.jpg" alt="Representative image of corporate security access management" loading="lazy" />
+            <div class="gallery-item__zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></div>
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__tag">Security</span>
+              <span class="gallery-item__title">Corporate Lobby Access Control</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-item reveal reveal-delay-3"
+            tabindex="0"
+            data-category="manpower"
+            data-label="Manpower"
+            data-title="Trained Facility &amp; Support Team"
+          >
+            <img src="images/service-manpower.jpg" alt="Representative image of skilled manpower and supervision team" loading="lazy" />
+            <div class="gallery-item__zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></div>
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__tag">Manpower</span>
+              <span class="gallery-item__title">Trained Facility &amp; Support Team</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-item reveal reveal-delay-1"
+            tabindex="0"
+            data-category="technical"
+            data-label="Technical Services"
+            data-title="Electrical &amp; Preventive Maintenance"
+          >
+            <img src="images/service-technical.jpg" alt="Representative image of electrical preventive maintenance" loading="lazy" />
+            <div class="gallery-item__zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></div>
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__tag">Technical Services</span>
+              <span class="gallery-item__title">Electrical &amp; Preventive Maintenance</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-item reveal reveal-delay-2"
+            tabindex="0"
+            data-category="facility"
+            data-label="Facility Management"
+            data-title="Integrated Business Park Operations"
+          >
+            <img src="images/service-facility.jpg" alt="Representative image of integrated facility management" loading="lazy" />
+            <div class="gallery-item__zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></div>
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__tag">Facility Management</span>
+              <span class="gallery-item__title">Integrated Business Park Operations</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-item reveal reveal-delay-3"
+            tabindex="0"
+            data-category="housekeeping"
+            data-label="Support Services"
+            data-title="Executive Pantry &amp; Hospitality"
+          >
+            <img src="images/service-support.jpg" alt="Representative image of corporate pantry and office support" loading="lazy" />
+            <div class="gallery-item__zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></div>
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__tag">Support Services</span>
+              <span class="gallery-item__title">Executive Pantry &amp; Hospitality</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="gallery-disclaimer">
+          Note: Images displayed above are representative visuals illustrating facility service standards.
+        </p>
+
+        <div class="section-cta reveal">
+          <a href="pages/gallery.html" class="btn btn--primary btn--lg">
+            View Full Gallery <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image Preview">
+    <button type="button" class="lightbox__btn lightbox__close" id="lightboxClose" aria-label="Close lightbox">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="lightbox__btn lightbox__prev" id="lightboxPrev" aria-label="Previous image">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" class="lightbox__img" id="lightboxImg" />
+      <figcaption class="lightbox__caption">
+        <div class="lightbox__caption-title" id="lightboxTitle"></div>
+        <div class="lightbox__caption-meta" id="lightboxMeta"></div>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox__btn lightbox__next" id="lightboxNext" aria-label="Next image">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <!-- Column 1: Brand -->
+      <div class="footer-about">
+        <a href="index.html" class="footer-brand" aria-label="JBBM Infra Services Home">
+          <img src="images/logo.png" alt="JBBM Infra Services Logo" class="footer-brand__logo" width="48" height="48" />
+          <span>
+            <span class="footer-brand__name">JBBM Infra Services</span>
+            <span class="footer-brand__tagline">Facility &amp; Infrastructure</span>
+          </span>
+        </a>
+        <p>
+          Delivering dependable, efficient, and quality-driven facility management, housekeeping,
+          security, manpower, and technical maintenance solutions across India.
+        </p>
+        <div class="footer-social" aria-label="Social Media Links">
+          <a href="#" aria-label="Facebook (Placeholder)" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="LinkedIn (Placeholder)" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram (Placeholder)" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="X / Twitter (Placeholder)" title="Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Home</a></li>
+          <li><a href="pages/about.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> About Us</a></li>
+          <li><a href="pages/services.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Services</a></li>
+          <li><a href="pages/gallery.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Gallery</a></li>
+          <li><a href="pages/contact.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Our Services -->
+      <div class="footer-col">
+        <h3>Our Services</h3>
+        <ul class="footer-links">
+          <li><a href="pages/services.html#housekeeping"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Housekeeping</a></li>
+          <li><a href="pages/services.html#security"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Security</a></li>
+          <li><a href="pages/services.html#manpower"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Manpower</a></li>
+          <li><a href="pages/services.html#technical"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Technical Services</a></li>
+          <li><a href="pages/services.html#facility-management"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Facility Management</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact Information -->
+      <div class="footer-col">
+        <h3>Contact Information</h3>
+        <ul class="footer-contact">
+          <li>
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <span>[Add Company Phone Number]</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <span>[Add Official Email Address]</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span>[Add Registered Office Address]</span>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            <a
+              href="https://wa.me/910000000000?text=Hello%20JBBM%20Infra%20Services%2C%20I%20am%20interested%20in%20your%20facility%20management%20services.%20Please%20share%20more%20details."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Contact (Placeholder)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>&copy; 2026 JBBM Infra Services. All Rights Reserved.</p>
+        <div class="footer-bottom__links">
+          <a href="https://jbbm.co.in" target="_blank" rel="noopener noreferrer">jbbm.co.in</a>
+          <a href="pages/contact.html">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Floating WhatsApp Button (Replace 910000000000 with actual company WhatsApp number) -->
+  <a
+    href="https://wa.me/910000000000?text=Hello%20JBBM%20Infra%20Services%2C%20I%20am%20interested%20in%20your%20facility%20management%20services.%20Please%20share%20more%20details."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with JBBM Infra Services on WhatsApp"
+  >
+    <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

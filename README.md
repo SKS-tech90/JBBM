@@ -1,8 +1,8 @@
-# JBBM Infra Services — Corporate Website
+# JBBM Infraservices — Corporate Website
 
 Official Domain: [https://jbbm.co.in](https://jbbm.co.in)
 
-A modern, responsive, multi-page corporate website built for **JBBM Infra Services** using pure **HTML5**, **CSS3**, **Vanilla JavaScript**, **Font Awesome 6**, and **Google Fonts (`Poppins` & `Inter`)** — with zero frontend frameworks.
+A modern, responsive, multi-page corporate website built for **JBBM Infraservices** using pure **HTML5**, **CSS3**, **Vanilla JavaScript**, **Font Awesome 6**, and **Google Fonts (`Poppins` & `Inter`)** — with zero frontend frameworks.
 
 ---
 
@@ -26,7 +26,7 @@ JBBM-Infra-Services/
 │   └── script.js               # Hero slider, sticky nav, dropdown, mobile drawer, scroll reveal, gallery filter/lightbox, form validation
 │
 ├── images/
-│   ├── logo.png                # Brand emblem mark (512×512 PNG)
+│   ├── logo1.png               # Official JBBM brand logo (612×240 PNG)
 │   ├── slider1.jpg             # Hero Slide 1 (16:9)
 │   ├── slider2.jpg             # Hero Slide 2 (16:9)
 │   ├── slider3.jpg             # Hero Slide 3 (16:9)
@@ -62,14 +62,14 @@ JBBM-Infra-Services/
 
 To ensure no invented or unverified company details are published, the following placeholders are intentionally included and must be replaced with official company data before going live:
 
-1. **Phone Number**: Search for `[Add Company Phone Number]` across all HTML files and replace with the verified phone number.
-2. **Email Address**: Search for `[Add Official Email Address]` across all HTML files and replace with the official email address.
-3. **Office Address**: Search for `[Add Registered Office Address]` across all HTML files and replace with the full registered office address.
-4. **WhatsApp Number**: Replace `910000000000` inside `https://wa.me/910000000000?...` links across all HTML files with the official WhatsApp number (country code + digits, no `+` or spaces).
+1. **Phone Number (Configured)**: `+91-7426808751` (linked via `tel:+917426808751`).
+2. **Email Address (Configured)**: `info@jbbm.co.in` (linked via `mailto:info@jbbm.co.in`).
+3. **Office Address (Configured)**: `Ashok Vihar Phase - III, Gurugram, Haryana - 122001`.
+4. **WhatsApp Number (Configured)**: `https://wa.me/917426808751` (update if a separate WhatsApp number is used).
 5. **Social Media Links**: Replace `href="#"` placeholders inside `.topbar__social` and `.footer-social` with official Facebook, LinkedIn, Instagram, and X/Twitter URLs.
-6. **Google Maps Embed**: In `pages/contact.html`, replace the `.map-placeholder` block inside `.map-wrapper` with the official Google Maps `<iframe>` embed code for the office location.
+6. **Google Maps Embed (Configured)**: Displays `Ashok Vihar Phase - III, Gurugram, Haryana - 122001` in `pages/contact.html` (update the `src` URL if you later add a specific building/house pin).
 7. **Contact Form Backend**: The inquiry form (`#contactForm` in `pages/contact.html`) validates inputs locally and honestly states that no backend is connected yet. Connect it to your server API, PHP mailer, or a form service such as Formspree / Web3Forms / EmailJS before launch, then update the submit handler in `js/script.js`.
-8. **Optional Photography Swap**: Representative corporate visuals are included in `images/` and `images/gallery/`. Whenever real, approved photos of JBBM Infra Services' team, housekeeping operations, or client sites become available, replace those files using the same filenames and `4:3` / `16:9` aspect ratios.
+8. **Optional Photography Swap**: Representative corporate visuals are included in `images/` and `images/gallery/`. Whenever real, approved photos of JBBM Infraservices' team, housekeeping operations, or client sites become available, replace those files using the same filenames and `4:3` / `16:9` aspect ratios.
 
 ---
 
@@ -111,4 +111,4 @@ After deploying, verify:
 
 ---
 
-© 2026 **JBBM Infra Services**. All Rights Reserved.
+© 2026 **JBBM Infraservices**. All Rights Reserved.

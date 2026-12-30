@@ -1,5 +1,5 @@
 /**
- * JBBM Infra Services - Main Interactive Script
+ * JBBM Infraservices - Main Interactive Script
  * Official Domain: https://jbbm.co.in
  * Pure Vanilla JavaScript (ES6+) - No frameworks or dependencies
  */

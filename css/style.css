@@ -1,5 +1,5 @@
 /* ==========================================================================
-   JBBM Infra Services - Corporate Website Stylesheet
+   JBBM Infraservices - Corporate Website Stylesheet
    Official Domain: https://jbbm.co.in
    Pure CSS3 (No frameworks) - Responsive, Accessible & Performance-First
    ========================================================================== */
@@ -512,13 +512,16 @@ h6 {
 }
 
 .brand__logo {
-  width: 46px;
-  height: 46px;
-  object-fit: contain;
-  border-radius: 8px;
-  background-color: var(--color-white);
-  padding: 2px;
-  border: 1px solid rgba(11, 31, 58, 0.08);
+  height: 44px;
+  width: auto;
+  aspect-ratio: 612 / 224;
+  object-fit: cover;
+  object-position: center bottom;
+  border-radius: 7px;
+  background-color: #113b83;
+  padding: 0;
+  border: 1px solid rgba(11, 31, 58, 0.12);
+  box-shadow: var(--shadow-xs);
   transition: transform var(--transition-fast);
 }
 
@@ -2325,18 +2328,25 @@ textarea.form-control {
   gap: 0.45rem;
 }
 
-/* Google Map Placeholder */
+/* Google Map */
 .map-wrapper {
   position: relative;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-md);
-  min-height: 360px;
+  height: clamp(320px, 48vw, 430px);
   background: linear-gradient(135deg, #e7eff9 0%, #f4f7fb 50%, #e1eaf6 100%);
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.map-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
 .map-wrapper__grid {
@@ -2419,12 +2429,15 @@ textarea.form-control {
 }
 
 .footer-brand__logo {
-  width: 48px;
   height: 48px;
-  object-fit: contain;
-  border-radius: 10px;
-  background-color: var(--color-white);
-  padding: 4px;
+  width: auto;
+  aspect-ratio: 612 / 224;
+  object-fit: cover;
+  object-position: center bottom;
+  border-radius: 8px;
+  background-color: #113b83;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
 }
 
 .footer-brand__name {
@@ -2946,8 +2959,8 @@ textarea.form-control {
   }
 
   .brand__logo {
-    width: 40px;
-    height: 40px;
+    height: 36px;
+    width: auto;
   }
 
   .whatsapp-float {
